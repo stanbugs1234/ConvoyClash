@@ -1,0 +1,17 @@
+{
+    "name": "ConvoyClash.Towers",
+    "rootNamespace": "ConvoyClash.Towers",
+    "references": [
+        "ConvoyClash.Core",
+        "ConvoyClash.Units"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

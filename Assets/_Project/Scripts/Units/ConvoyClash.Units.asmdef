@@ -1,0 +1,17 @@
+{
+    "name": "ConvoyClash.Units",
+    "rootNamespace": "ConvoyClash.Units",
+    "references": [
+        "ConvoyClash.Core",
+        "ConvoyClash.Cards"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,22 @@
+{
+    "name": "ConvoyClash.UI",
+    "rootNamespace": "ConvoyClash.UI",
+    "references": [
+        "ConvoyClash.Core",
+        "ConvoyClash.Battle",
+        "ConvoyClash.Cards",
+        "ConvoyClash.Player",
+        "ConvoyClash.Networking"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "Unity.TextMeshPro"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
